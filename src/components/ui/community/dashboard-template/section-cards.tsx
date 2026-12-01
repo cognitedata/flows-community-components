@@ -7,10 +7,8 @@ import {
   CardHeaderCenter,
   CardHeaderEnd,
   CardTitle,
-  Count,
-  CountUnit,
-  CountValue,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/card';
+import { Count, CountUnit, CountValue } from '@cognite/aura/components/count';
 import { IconTrendingDown, IconTrendingUp } from '@tabler/icons-react';
 import type { ReactNode } from 'react';
 

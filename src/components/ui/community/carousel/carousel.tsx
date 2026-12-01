@@ -1,4 +1,4 @@
-import { Button } from '@cognite/aura/components';
+import { Button } from '@cognite/aura/components/button';
 import { cn } from '@cognite/aura/utils';
 import { IconArrowLeft, IconArrowRight } from '@tabler/icons-react';
 import useEmblaCarousel, {

@@ -1,6 +1,6 @@
 'use client';
 
-import { Button } from '@cognite/aura/components';
+import { Button } from '@cognite/aura/components/button';
 import { IconArrowRight, IconStarFilled } from '@tabler/icons-react';
 import * as React from 'react';
 import { Link } from 'react-router-dom';

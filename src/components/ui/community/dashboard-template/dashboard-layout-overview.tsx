@@ -13,7 +13,7 @@ import {
   CardHeader,
   CardHeaderCenter,
   CardTitle,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/card';
 import type { ReactNode } from 'react';
 import { Area, AreaChart, CartesianGrid, XAxis } from 'recharts';
 

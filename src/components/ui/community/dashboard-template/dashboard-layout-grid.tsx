@@ -1,10 +1,10 @@
+import { Badge } from '@cognite/aura/components/badge';
+import { Button } from '@cognite/aura/components/button';
 import {
-  Badge,
-  Button,
   CheckboxItem,
   CheckboxItemControl,
-  Search,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/checkbox';
+import { Search } from '@cognite/aura/components/search';
 import { cn } from '@cognite/aura/utils';
 import { IconFilter, IconPlus } from '@tabler/icons-react';
 import type { ReactNode } from 'react';

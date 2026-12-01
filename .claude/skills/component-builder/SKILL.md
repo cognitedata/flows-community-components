@@ -31,7 +31,7 @@ Do not add `data-testid` attributes in production component code. Keep tests sem
 
 ## Community Import Paths
 
-Community components import Core from `@cognite/aura/components` and `@cognite/aura/utils`. Prefer those package imports over local `@/*` aliases for anything that ships through the registry.
+Community components import Core from per-component subpaths (e.g. `@cognite/aura/components/button`) and `@cognite/aura/utils`. Prefer those package imports over local `@/*` aliases for anything that ships through the registry.
 
 ## Fusion Type Safety Rules
 

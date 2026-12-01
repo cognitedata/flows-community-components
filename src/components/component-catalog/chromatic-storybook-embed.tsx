@@ -1,4 +1,4 @@
-import { Loader } from '@cognite/aura/components';
+import { Loader } from '@cognite/aura/components/loader';
 import * as React from 'react';
 
 import {

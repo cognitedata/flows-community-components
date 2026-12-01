@@ -1,5 +1,5 @@
+import { Button } from '@cognite/aura/components/button';
 import {
-  Button,
   Card,
   CardContent,
   CardDescription,
@@ -7,10 +7,8 @@ import {
   CardHeaderEnd,
   CardHeaderStart,
   CardTitle,
-  Count,
-  CountUnit,
-  CountValue,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/card';
+import { Count, CountUnit, CountValue } from '@cognite/aura/components/count';
 import { cn } from '@cognite/aura/utils';
 import { IconDotsVertical } from '@tabler/icons-react';
 import { type ReactNode, useId } from 'react';

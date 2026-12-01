@@ -1,4 +1,4 @@
-import { Button } from '@cognite/aura/components';
+import { Button } from '@cognite/aura/components/button';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { IconAlertTriangle, IconCheck, IconTrash } from '@tabler/icons-react';
 import { useState } from 'react';

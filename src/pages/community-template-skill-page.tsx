@@ -1,4 +1,7 @@
-import { CodeBlock, CodeBlockCopyButton } from '@cognite/aura/components';
+import {
+  CodeBlock,
+  CodeBlockCopyButton,
+} from '@cognite/aura/components/code-block';
 import { Link, Navigate, useParams } from 'react-router-dom';
 
 import { MarkdownDoc } from '@/components/documentation/markdown-doc';

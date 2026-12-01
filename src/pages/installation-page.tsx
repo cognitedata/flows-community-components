@@ -1,4 +1,7 @@
-import { CodeBlock, CodeBlockCopyButton } from '@cognite/aura/components';
+import {
+  CodeBlock,
+  CodeBlockCopyButton,
+} from '@cognite/aura/components/code-block';
 import { type ReactNode, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 

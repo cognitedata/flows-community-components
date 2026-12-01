@@ -1,4 +1,4 @@
-import { Badge } from '@cognite/aura/components';
+import { Badge } from '@cognite/aura/components/badge';
 
 import type { PrimitiveStatus } from '@/lib/component-catalog-data';
 

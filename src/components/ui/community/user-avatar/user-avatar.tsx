@@ -1,4 +1,4 @@
-import { Avatar, AvatarFallback } from '@cognite/aura/components';
+import { Avatar, AvatarFallback } from '@cognite/aura/components/avatar';
 import { cn } from '@cognite/aura/utils';
 import type { CogniteClient } from '@cognite/sdk';
 import { IconAlertTriangle, IconKey, IconUser } from '@tabler/icons-react';

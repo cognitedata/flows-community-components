@@ -1,4 +1,5 @@
-import { Avatar, AvatarFallback, Button } from '@cognite/aura/components';
+import { Avatar, AvatarFallback } from '@cognite/aura/components/avatar';
+import { Button } from '@cognite/aura/components/button';
 import { IconMapPin, IconPlus } from '@tabler/icons-react';
 import { type ReactNode, useState } from 'react';
 
