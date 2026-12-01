@@ -1,4 +1,4 @@
-import { HelperText } from '@cognite/aura/components';
+import { HelperText } from '@cognite/aura/components/helper-text';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import {
   IconAlertTriangle,

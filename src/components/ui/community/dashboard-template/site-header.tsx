@@ -3,9 +3,8 @@ import {
   BreadcrumbItem,
   BreadcrumbList,
   BreadcrumbPage,
-  Topbar,
-  TopbarLeft,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/breadcrumb';
+import { Topbar, TopbarLeft } from '@cognite/aura/components/topbar';
 import type { ReactNode } from 'react';
 
 export function SiteHeader(): ReactNode {

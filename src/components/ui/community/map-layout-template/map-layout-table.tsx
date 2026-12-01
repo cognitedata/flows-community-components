@@ -1,8 +1,8 @@
+import { Badge } from '@cognite/aura/components/badge';
 import {
-  Badge,
   CheckboxItem,
   CheckboxItemControl,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/checkbox';
 import { cn } from '@cognite/aura/utils';
 import { IconDots } from '@tabler/icons-react';
 import type { ReactNode } from 'react';

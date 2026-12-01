@@ -1,6 +1,7 @@
 import { mergeProps } from '@base-ui/react/merge-props';
 import { useRender } from '@base-ui/react/use-render';
-import { Badge, Loader } from '@cognite/aura/components';
+import { Badge } from '@cognite/aura/components/badge';
+import { Loader } from '@cognite/aura/components/loader';
 import { cn } from '@cognite/aura/utils';
 import { cva, type VariantProps } from 'class-variance-authority';
 import * as MapLibreGL from 'maplibre-gl';

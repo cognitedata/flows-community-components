@@ -1,4 +1,5 @@
-import { Badge, Button } from '@cognite/aura/components';
+import { Badge } from '@cognite/aura/components/badge';
+import { Button } from '@cognite/aura/components/button';
 import type { ReactNode } from 'react';
 
 import {

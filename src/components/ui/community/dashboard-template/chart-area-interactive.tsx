@@ -10,10 +10,12 @@ import {
   CardDescription,
   CardHeader,
   CardTitle,
+} from '@cognite/aura/components/card';
+import {
   SegmentedControl,
   SegmentedControlButton,
   SegmentedControlList,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/segmented-control';
 import type { ReactNode } from 'react';
 import { useMemo, useState } from 'react';
 import { Area, AreaChart, CartesianGrid, XAxis } from 'recharts';

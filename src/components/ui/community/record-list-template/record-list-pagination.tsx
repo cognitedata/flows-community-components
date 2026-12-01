@@ -12,11 +12,13 @@ import {
   PaginationResultsPerPageLabel,
   PaginationSelectTrigger,
   PaginationStatus,
+} from '@cognite/aura/components/pagination';
+import {
   Select,
   SelectContent,
   SelectItem,
   SelectValue,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/select';
 import type { MouseEvent, ReactNode } from 'react';
 
 function keepPage(event: MouseEvent<HTMLAnchorElement>) {

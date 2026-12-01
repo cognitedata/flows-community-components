@@ -1,16 +1,17 @@
+import { Avatar, AvatarFallback } from '@cognite/aura/components/avatar';
+import { Badge } from '@cognite/aura/components/badge';
+import { Button } from '@cognite/aura/components/button';
 import {
-  Avatar,
-  AvatarFallback,
-  Badge,
-  Button,
   CheckboxItem,
   CheckboxItemControl,
   CheckboxItemLabel,
+} from '@cognite/aura/components/checkbox';
+import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/dropdown-menu';
 import { DataGrid } from '@cognite/aura/data-grid';
 import { IconDotsVertical } from '@tabler/icons-react';
 import type { ColumnDef } from '@tanstack/react-table';

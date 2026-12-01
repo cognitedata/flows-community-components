@@ -1,4 +1,4 @@
-import { Search } from '@cognite/aura/components';
+import { Search } from '@cognite/aura/components/search';
 import { cn } from '@cognite/aura/utils';
 import type { ReactNode } from 'react';
 

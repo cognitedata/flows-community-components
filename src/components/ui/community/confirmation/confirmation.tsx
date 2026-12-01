@@ -1,10 +1,10 @@
+import { Alert } from '@cognite/aura/components/alert';
+import { Button } from '@cognite/aura/components/button';
 import {
-  Alert,
-  Button,
   Collapsible,
   CollapsibleContent,
   CollapsibleTrigger,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/collapsible';
 import { cn } from '@cognite/aura/utils';
 import { IconChevronDown } from '@tabler/icons-react';
 import {

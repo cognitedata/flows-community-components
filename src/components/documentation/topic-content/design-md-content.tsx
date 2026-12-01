@@ -2,7 +2,7 @@ import {
   CodeBlock,
   CodeBlockCollapseButton,
   CodeBlockCopyButton,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/code-block';
 import auraDesignMd from '@cognite/aura/DESIGN.md?raw';
 
 import { MarkdownDoc } from '@/components/documentation/markdown-doc';

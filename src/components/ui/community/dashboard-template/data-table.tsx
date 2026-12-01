@@ -1,37 +1,47 @@
+import { Badge } from '@cognite/aura/components/badge';
+import { Button } from '@cognite/aura/components/button';
 import {
-  Badge,
-  Button,
   CheckboxItem,
   CheckboxItemControl,
   CheckboxItemLabel,
+} from '@cognite/aura/components/checkbox';
+import {
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
+} from '@cognite/aura/components/dropdown-menu';
+import {
   EmptyState,
   EmptyStateDescription,
   EmptyStateIcon,
   EmptyStateTitle,
-  Input,
-  Label,
+} from '@cognite/aura/components/empty-state';
+import { Input } from '@cognite/aura/components/input';
+import { Label } from '@cognite/aura/components/label';
+import {
   Pagination,
   PaginationContent,
   PaginationItem,
   PaginationNext,
   PaginationPrevious,
   PaginationStatus,
+} from '@cognite/aura/components/pagination';
+import {
   Select,
   SelectContent,
   SelectItem,
   SelectTrigger,
   SelectValue,
+} from '@cognite/aura/components/select';
+import { toast } from '@cognite/aura/components/sonner-toast';
+import {
   Tabs,
   TabsList,
   TabsPanel,
   TabsTrigger,
-  toast,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/tabs';
 import { cn } from '@cognite/aura/utils';
 import {
   IconCircleCheck,

@@ -1,4 +1,7 @@
-import { CodeBlock, CodeBlockCopyButton } from '@cognite/aura/components';
+import {
+  CodeBlock,
+  CodeBlockCopyButton,
+} from '@cognite/aura/components/code-block';
 import type React from 'react';
 
 import { PackageManagerCommandTabs } from '@/components/community/package-manager-commands';

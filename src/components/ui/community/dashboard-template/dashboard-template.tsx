@@ -1,4 +1,5 @@
-import { Toaster, TooltipProvider } from '@cognite/aura/components';
+import { Toaster } from '@cognite/aura/components/sonner-toast';
+import { TooltipProvider } from '@cognite/aura/components/tooltip';
 import type { ReactNode } from 'react';
 
 import { ChartAreaInteractive } from './chart-area-interactive';
