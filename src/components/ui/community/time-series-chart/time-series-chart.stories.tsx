@@ -7,7 +7,7 @@ import {
   CardHeaderEnd,
   CardHeaderStart,
   CardTitle,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/card';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { expect, fireEvent, userEvent, waitFor, within } from 'storybook/test';
 

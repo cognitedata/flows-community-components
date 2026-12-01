@@ -1,4 +1,8 @@
-import { Banner, BannerIcon, BannerTitle } from '@cognite/aura/components';
+import {
+  Banner,
+  BannerIcon,
+  BannerTitle,
+} from '@cognite/aura/components/banner';
 import { IconInfoCircle } from '@tabler/icons-react';
 import type * as React from 'react';
 

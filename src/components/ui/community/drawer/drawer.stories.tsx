@@ -1,4 +1,7 @@
-import { Button, Input, Label, Textarea } from '@cognite/aura/components';
+import { Button } from '@cognite/aura/components/button';
+import { Input } from '@cognite/aura/components/input';
+import { Label } from '@cognite/aura/components/label';
+import { Textarea } from '@cognite/aura/components/textarea';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import type { ComponentProps } from 'react';
 import { useState } from 'react';

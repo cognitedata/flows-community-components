@@ -1,12 +1,12 @@
+import { Button } from '@cognite/aura/components/button';
 import {
-  Button,
   Item,
   ItemGroup,
   ItemSectionHeader,
   ItemSectionHeaderTitle,
   ItemTitle,
-  Search,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/item';
+import { Search } from '@cognite/aura/components/search';
 import { IconFilter } from '@tabler/icons-react';
 import type { ReactNode } from 'react';
 

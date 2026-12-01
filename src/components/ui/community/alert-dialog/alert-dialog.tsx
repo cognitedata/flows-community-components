@@ -1,5 +1,5 @@
 import { AlertDialog as AlertDialogPrimitive } from '@base-ui/react/alert-dialog';
-import { Button } from '@cognite/aura/components';
+import { Button } from '@cognite/aura/components/button';
 import { cn, getPortalContainer } from '@cognite/aura/utils';
 import {
   type ComponentProps,

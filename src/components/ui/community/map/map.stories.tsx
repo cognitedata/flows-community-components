@@ -1,12 +1,12 @@
+import { Badge } from '@cognite/aura/components/badge';
 import {
-  Badge,
   Card,
   CardDescription,
   CardHeader,
   CardHeaderCenter,
   CardHeaderEnd,
   CardTitle,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/card';
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import {
   IconBolt,

@@ -18,7 +18,7 @@ import {
   DropdownMenuSubContent,
   DropdownMenuSubTrigger,
   DropdownMenuTrigger,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/dropdown-menu';
 import { cn } from '@cognite/aura/utils';
 import { IconCheck, IconCircle } from '@tabler/icons-react';
 import {

@@ -5,12 +5,10 @@ import {
   ActionToolbarPrimaryAction,
   ActionToolbarSelection,
   ActionToolbarSelectionSummary,
-  Button,
-  Separator,
-  Tabs,
-  TabsList,
-  TabsTrigger,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/action-toolbar';
+import { Button } from '@cognite/aura/components/button';
+import { Separator } from '@cognite/aura/components/separator';
+import { Tabs, TabsList, TabsTrigger } from '@cognite/aura/components/tabs';
 import { IconBuildingFactory, IconPlus } from '@tabler/icons-react';
 import { type ReactNode, useState } from 'react';
 

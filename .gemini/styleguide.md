@@ -13,7 +13,7 @@ Use this checklist when reviewing pull requests. Flag deviations as requested ch
 ## Community Components
 - New components live under `src/components/ui/community/<name>/` with `index.ts`, `<name>.metadata.ts`, and Storybook title `Community/<Name>`.
 - Metadata must include `name`, `status: 'experimental'` (or another valid status), and `description`.
-- Import Core from `@cognite/aura/components` and `@cognite/aura/utils`.
+- Import Core from per-component subpaths (e.g. `@cognite/aura/components/button`) and `@cognite/aura/utils`.
 - After component changes, require `pnpm run registry:check` (or `registry:build` with committed `registry.json` + `public/r/`).
 
 ## Storybook Stories

@@ -1,4 +1,7 @@
-import { CodeBlock, CodeBlockCopyButton } from '@cognite/aura/components';
+import {
+  CodeBlock,
+  CodeBlockCopyButton,
+} from '@cognite/aura/components/code-block';
 import * as React from 'react';
 import type { Components } from 'react-markdown';
 import Markdown from 'react-markdown';

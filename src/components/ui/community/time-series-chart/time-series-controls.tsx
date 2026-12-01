@@ -1,12 +1,12 @@
+import { Badge } from '@cognite/aura/components/badge';
+import { Button } from '@cognite/aura/components/button';
+import { Kbd } from '@cognite/aura/components/kbd';
 import {
-  Badge,
-  Button,
-  Kbd,
   SegmentedControl,
   SegmentedControlButton,
   SegmentedControlList,
-  Toggle,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/segmented-control';
+import { Toggle } from '@cognite/aura/components/toggle';
 import { cn } from '@cognite/aura/utils';
 import { IconZoomReset } from '@tabler/icons-react';
 import { format } from 'd3-format';

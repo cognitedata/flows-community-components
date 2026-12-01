@@ -5,7 +5,7 @@ import {
   CardHeaderCenter,
   CardHeaderEnd,
   CardTitle,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/card';
 import { cn } from '@cognite/aura/utils';
 import type { ReactNode } from 'react';
 

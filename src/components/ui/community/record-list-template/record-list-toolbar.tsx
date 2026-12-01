@@ -1,20 +1,24 @@
+import { Badge } from '@cognite/aura/components/badge';
+import { Button } from '@cognite/aura/components/button';
 import {
-  Badge,
-  Button,
   DropdownMenu,
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
-  Search,
+} from '@cognite/aura/components/dropdown-menu';
+import { Search } from '@cognite/aura/components/search';
+import {
   SegmentedControl,
   SegmentedControlButton,
   SegmentedControlList,
-  Toggle,
+} from '@cognite/aura/components/segmented-control';
+import { Toggle } from '@cognite/aura/components/toggle';
+import {
   Tooltip,
   TooltipContent,
   TooltipProvider,
   TooltipTrigger,
-} from '@cognite/aura/components';
+} from '@cognite/aura/components/tooltip';
 import {
   IconColumns3,
   IconDotsVertical,

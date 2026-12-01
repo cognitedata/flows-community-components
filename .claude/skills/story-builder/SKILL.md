@@ -119,7 +119,7 @@ When using emoji in story render output, wrap each emoji with semantic labeling,
 
 ## Fusion Import Strategy
 
-For stories under `src/components/ui/community/**`, import Core primitives from `@cognite/aura/components` and keep Storybook titles under `Community/<Name>`.
+For stories under `src/components/ui/community/**`, import Core primitives from per-component subpaths (e.g. `@cognite/aura/components/button`) and keep Storybook titles under `Community/<Name>`.
 
 ## argTypes
 
