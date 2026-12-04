@@ -29,7 +29,37 @@ const galleryModules = import.meta.glob<Record<string, unknown>>(
 );
 
 /** Catalog slugs whose package component name differs. */
-const SLUG_ALIASES: Record<string, string> = { radio: 'radio-group' };
+const SLUG_ALIASES: Record<string, string> = {
+  radio: 'radio-group',
+  scroll: 'scroll-area',
+  sonner: 'sonner-toast',
+  'text-area': 'textarea',
+  'tree-view': 'tree',
+};
+
+const PACKAGE_NAME_TO_SLUG = Object.fromEntries(
+  Object.entries(SLUG_ALIASES).map(([slug, name]) => [name, slug])
+);
+
+// DESIGN.md links to per-component guidance with package-relative hrefs,
+// e.g. `./src/components/ui/core/tabs/tabs.md`.
+const PACKAGE_DOC_HREF_PATTERN =
+  /^(?:\.\/)?src\/components\/ui\/core\/([\w-]+)\/\1\.md$/;
+
+/**
+ * Resolves a package-relative component doc href to the site's component
+ * page, or to the published file when the site has no page for it.
+ */
+export function resolveAuraPackageDocHref(
+  href: string,
+  isCatalogSlug: (slug: string) => boolean
+): string {
+  const name = PACKAGE_DOC_HREF_PATTERN.exec(href)?.[1];
+  if (!name) return href;
+  const slug = PACKAGE_NAME_TO_SLUG[name] ?? name;
+  if (isCatalogSlug(slug)) return `/aura/components/${slug}`;
+  return `https://unpkg.com/@cognite/aura/${href.replace(/^\.\//, '')}`;
+}
 
 const AURA_PACKAGE_DOCS: Record<string, AuraPackageDocsSource> = {};
 

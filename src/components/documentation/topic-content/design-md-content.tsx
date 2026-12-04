@@ -7,6 +7,8 @@ import auraDesignMd from '@cognite/aura/DESIGN.md?raw';
 
 import { MarkdownDoc } from '@/components/documentation/markdown-doc';
 import { ContentSection } from '@/components/foundations/content-primitives';
+import { resolveAuraPackageDocHref } from '@/lib/aura-package-docs';
+import { getComponentBySlug } from '@/lib/component-catalog-data';
 
 const GOOGLE_DESIGN_MD_URL = 'https://github.com/google-labs-code/design.md';
 
@@ -26,6 +28,14 @@ function splitDesignMarkdown(source: string): {
 }
 
 const { frontMatter, body } = splitDesignMarkdown(auraDesignMd);
+
+function isVisibleCatalogSlug(slug: string) {
+  const component = getComponentBySlug(slug);
+  return component !== null && !component.hidden;
+}
+
+const resolveDesignMdHref = (href: string) =>
+  resolveAuraPackageDocHref(href, isVisibleCatalogSlug);
 
 export function DesignMdIntro() {
   return (
@@ -63,7 +73,7 @@ export function DesignMdContent() {
           </CodeBlock>
         </ContentSection>
       ) : null}
-      <MarkdownDoc markdown={body} />
+      <MarkdownDoc markdown={body} resolveHref={resolveDesignMdHref} />
     </>
   );
 }
