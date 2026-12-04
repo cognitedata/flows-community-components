@@ -84,7 +84,7 @@ function MarkdownLink({
   children: React.ReactNode;
 }) {
   if (!href) return <span>{children}</span>;
-  const resolved = resolveHref?.(href) ?? resolveMarkdownHref(href);
+  const resolved = resolveMarkdownHref(resolveHref?.(href) ?? href);
   if (resolved.startsWith('/')) {
     return (
       <Link to={resolved} className={LINK_CLASS_NAME}>
